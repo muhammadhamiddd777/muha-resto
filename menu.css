@@ -1,0 +1,172 @@
+
+/* SET WARNA BACKGROUND */
+body {
+    background-color: rgb(42, 213, 88);
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.header img {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+
+.header h1 {
+    font-family: monospace;
+    font-weight: 900;
+}
+
+/* NAVIGASI */
+.navigation {
+    background-color: rgb(142, 235, 151);
+    display: flex;
+    justify-content: space-around;
+    border-radius: 30px;
+    padding: 15px;
+    margin: 10px;
+}
+
+.navigation nav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+/* EFEK HOVER NAVIGASI */
+.navigation a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+/* GLOWING EFFECT */
+.navigation a:hover {
+    color: white;
+    background-color: rgb(42, 213, 88);
+    box-shadow: 
+        0 0 5px rgb(42, 213, 88),
+        0 0 15px rgb(42, 213, 88),
+        0 0 25px rgb(42, 213, 88);
+    transform: translateY(-3px);
+}
+
+/* DAFTAR MAKANAN */
+.makanan {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.daftar-makanan {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.makanan-card {
+    background-color: rgb(240, 240, 240);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.makanan-card img {
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* DAFTAR MINUMAN */
+.minuman {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 15px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.daftar-minuman {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.minuman-card {
+    background-color: rgb(240, 240, 240);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.minuman-card img {
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* HARGA */
+.harga-makanan,.harga-minuman {
+    background-color: rgb(42, 213, 88);
+    color:white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* FORMULIR */
+.formulir {
+    background-color: white;
+    padding: 25px;
+    margin: 15px;
+    border-radius: 15px;
+}
+
+.formulir input[type="text"],
+.formulir textarea {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.formulir textarea {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .makanan,
+    .minuman {
+        grid-template-columns: 1fr;
+    }
+
+    .daftar-makanan,
+    .daftar-minuman {
+        grid-column: 1;
+    }
+
+    .navigation nav {
+        gap: 15px;
+    }
+}

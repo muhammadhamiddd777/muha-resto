@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Muha Cuisine</title>
+  <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <img src="Muhacuisine.png" alt="Logo Muha Cuisine">
+    <h1>Welcome to Muha Cuisine</h1>
+    <p>Restoran UMKM Terbaik Nusantara</p>
+  </div>
+
+  <!-- Navigation -->
+  <div class="navigation">
+    <nav>
+      <a href="index.html">About Us</a>
+      <a href="menu.html">Menu</a>
+      <a href="lokasi.html">Lokasi</a>
+    </nav>
+  </div>
+
+  <!-- Menu Makanan -->
+  <div class="makanan">
+    <h1 class="daftar-makanan">Daftar Makanan</h1>
+    <div class="makanan-card">
+      <img src="buburayam.jpeg" alt="Bubur Ayam">
+      <h1>Bubur Ayam</h1>
+      <p>Deskripsi: Bubur nasi lembut dengan suwiran ayam, bawang goreng, seledri, kerupuk, dan kuah gurih yang menggugah selera.</p>
+      <button class="harga-makanan" type="button">Rp10.000</button>
+    </div>
+
+    <div class="makanan-card">
+      <img src="Nasi Ayam Geprek.jpeg" alt="Nasi Ayam Geprek">
+      <h1>Nasi Ayam Geprek</h1>
+      <p>Deskripsi: Ayam goreng tepung yang renyah dan digeprek bersama sambal pedas, disajikan dengan nasi putih hangat.</p>
+      <button class="harga-makanan" type="button">Rp14.000</button>
+    </div>
+
+    <div class="makanan-card">
+      <img src="Nasgor.jpeg" alt="Nasi Goreng">
+      <h1>Nasi Goreng</h1>
+      <p>Deskripsi: Nasi yang digoreng dengan bumbu rempah, kecap manis, dan tambahan telur serta pelengkap yang lezat.</p>
+      <button class="harga-makanan" type="button">Rp12.000</button>
+    </div>
+
+    <div class="makanan-card">
+      <img src="Roti Bakar.jpg" alt="Roti Bakar">
+      <h1>Roti Bakar</h1>
+      <p>Deskripsi: Roti yang dipanggang hingga renyah di luar dan lembut di dalam, dilengkapi dengan isian manis yang lezat.</p>
+      <button class="harga-makanan" type="button">Rp8.000</button>
+    </div>
+
+  </div>
+
+  <!-- Menu Minuman -->
+  <div class="minuman">
+    <h1 class="daftar-minuman">Daftar Minuman</h1>
+    
+    <div class="minuman-card">
+      <img src="Air putih 1500ml.jpeg" alt="Air Putih Oasis">
+      <h1>Air Putih Oasis 1500ml</h1>
+      <p>Deskripsi: Air mineral segar yang membantu memenuhi kebutuhan cairan tubuh dan cocok dinikmati kapan saja.</p>
+      <button class="harga-minuman" type="button">Rp6.000</button>
+    </div>
+
+    <div class="minuman-card">
+      <img src="Es teh tawar.jpeg" alt="Es Teh Tawar">
+      <h1>Es Teh Tawar</h1>
+      <p>Deskripsi: Teh pilihan yang disajikan dingin dengan es batu, memberikan sensasi segar tanpa tambahan gula.</p>
+      <button class="harga-minuman" type="button">Rp4.000</button>
+    </div>
+
+    <div class="minuman-card">
+      <img src="Teh Hangat.jpeg" alt="Teh Hangat">
+      <h1>Teh Hangat</h1>
+      <p>Deskripsi: Seduhan teh hangat dengan aroma khas dan cita rasa ringan yang cocok menemani hidangan.</p>
+      <button class="harga-minuman" type="button">Rp4.000</button>
+    </div>
+
+    <div class="minuman-card">
+      <img src="kopi susu.jpeg" alt="Kopi Susu">
+      <h1>Kopi Susu</h1>
+      <p>Deskripsi: Perpaduan kopi dengan susu yang menghasilkan cita rasa seimbang antara pahit, creamy, dan manis.</p>
+      <button class="harga-minuman" type="button">Rp7.500</button>
+    </div>
+
+  </div>
+
+  <!-- Formulir Pemesanan -->
+  <div class="formulir">
+
+    <h1>Formulir Pemesanan</h1>
+
+    <form>
+
+      <label for="nama">Nama Pemesan:</label>
+      <input type="text" id="nama" name="nama"placeholder="Masukkan nama pengguna" required>
+
+      <br><br>
+
+      <label>Opsi Pesanan:</label>
+
+      <input type="radio" id="ditempat" name="opsi" value="Makan di tempat">
+      <label for="ditempat">Makan di tempat</label>
+
+      <input type="radio" id="takehome" name="opsi" value="Take Home">
+      <label for="takehome">Take Home</label>
+
+      <br><br>
+
+      <label for="pesanan">Daftar Pesanan:</label>
+
+      <br>
+
+      <textarea id="pesanan" name="daftar-pesanan"rows="10" cols="50" placeholder="Masukkan daftar pesanan makanan/minuman sesuai kebutuhan Anda"></textarea>
+
+      <br><br>
+
+      <button type="submit">Kirim Pesanan</button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+/* SET WARNA BACKGROUND */
+body {
+    background-color: rgb(42, 213, 88);
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.header img {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+
+.header h1 {
+    font-family: monospace;
+    font-weight: 900;
+}
+
+/* NAVIGASI */
+.navigation {
+    background-color: rgb(142, 235, 151);
+    display: flex;
+    justify-content: space-around;
+    border-radius: 30px;
+    padding: 15px;
+    margin: 10px;
+}
+
+.navigation nav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+/* EFEK HOVER NAVIGASI */
+.navigation a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+/* GLOWING EFFECT */
+.navigation a:hover {
+    color: white;
+    background-color: rgb(42, 213, 88);
+    box-shadow: 
+        0 0 5px rgb(42, 213, 88),
+        0 0 15px rgb(42, 213, 88),
+        0 0 25px rgb(42, 213, 88);
+    transform: translateY(-3px);
+}
+
+/*Daftar Lokasi */
+.location{
+    background-color: white;
+    padding:20px;
+    margin:15px;
+    border-radius: 15px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap:20px;
+    
+    #judul-heading{
+        color:black;
+        text-align:center;
+        width:100%;
+    }
+
+    .outlet-card{
+        background-color: rgb(240,240,240);
+        padding:15px;
+        text-align: center;
+        border-radius: 15px;
+    }
+    .outlet-card img{
+        width:100%;
+        max-width: 250px;
+        height:180px;
+        object-fit:cover;
+        border-radius: 10px;
+    }
+
+    .building-area{
+        padding:8px 15px;
+        border:none;
+        border-radius:10px;
+        background-color:rgb(42, 213, 88);
+        font-weight:bold;
+        color:white;
+    }
+}
+
+.copyright{
+    background-color: white;
+    color:black;
+    text-align:center;
+}
+
+/* TABLET */
+@media screen and (max-width: 768px) {
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .navigation {
+        padding: 12px;
+    }
+
+    .location {
+        gap: 15px;
+    }
+
+    .outlet-card {
+        flex: 1 1 220px;
+    }
+}
+
+/* SMARTPHONE */
+@media screen and (max-width: 480px) {
+
+    .header {
+        padding: 15px;
+    }
+
+    .header img {
+        width: 90px;
+    }
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .navigation {
+        border-radius: 15px;
+        margin: 8px;
+        padding: 12px 5px;
+    }
+
+    .navigation nav {
+        gap: 5px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .location {
+        margin: 10px;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    #judul-heading {
+        font-size: 22px;
+    }
+
+    .outlet-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .outlet-card img {
+        max-width: 100%;
+        height: 200px;
+    }
+
+    .outlet-card h1 {
+        font-size: 22px;
+    }
+
+    .outlet-card h2 {
+        font-size: 18px;
+    }
+
+    .copyright {
+        font-size: 13px;
+    }
+}
